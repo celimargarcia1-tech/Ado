@@ -1,0 +1,38 @@
+/*Comentario*/
+body {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  /*background: darkred;*/
+  background: linear-gradient(darkblue, dodgerblue);
+  /*background-image: url("https://avo-magazine.com/wp-content/uploads/2025/05/Phantom-Siita-Electric-Ballroom2025-wonderlens16.jpg");*/
+  display: flex;
+  justify-content: space-between;
+  height: 50px;
+}
+nav>a {
+  text-decoration: none;
+  margin: auto;
+}
+nav a:link {
+  color: cyan;
+}
+nav a:visited {
+  color: white;
+}
+nav a:hover {
+  color: lightskyblue;
+}
+nav a:active {
+  color: lightblue;
+}
+body {
+  background-color:black;
+}
+h1, h2, li, p {
+  color:white;
+}
+.galeria {
+  width: 200px;
+}
